@@ -1,1 +1,3 @@
-AS
+Voor deze opdracht was er niet heel veel dat ik kon testen, ik heb getest of alles het goed deed op mijn eigen server en ook op de server van cyclic.
+Er waren wel wat nieuwe animaties en micro interacties die ik heb gebruikt op deze website waarbij ik wel moest oefenen en testen of het werkte zoals ik wou.
+En het werken met de API's was ook allemaal nog wel nieuw en vereiste ook wat testen en uitproberen met de code en de mogelijkheden die er zijn.
