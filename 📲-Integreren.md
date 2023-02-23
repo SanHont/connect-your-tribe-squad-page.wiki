@@ -2,4 +2,5 @@
 Net als bij het vorige project van de visite kaartjes moesten we deze keer ook weer onze website online zetten door middel van Cyclic. 
 Het ging wel makkelijker deze keer aangezien ik al wist hoe ik dit programma moest gebruiken. 
 Nu staat hij online en is de website hier te bezoeken:
+
 [connect-your-tribe-squad-page](https://long-gold-xerus-garb.cyclic.app)
