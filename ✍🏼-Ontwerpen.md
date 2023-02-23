@@ -12,6 +12,7 @@ Bij de tweede schets wou ik het wat simpeler houden, ik had hier bedacht om gewo
 Bij de derde dacht ik nog iets uitgebreider. Ik wou graag 3 "bubbels" op de pagina hebben waarvan elke bubbel een andere squad zou zijn en als je hier op zou hoveren dat dan de profielfoto's van de verschillende mensen zichtbaar zouden worden, en je hier dan op zou kunnen klikken om er meer informatie over te zien.
 
 Uiteindelijk is het geen van deze drie geworden en ben ik maar gewoon iets gaan maken wat op alle drie leek. Ik ben toen maar begonnen met de code maken en kwam er al snel een website waar ik wel tevreden mee was. Toen ik klaar was zag het er zo uit:
+
 <img src="https://user-images.githubusercontent.com/112860052/220631941-29bd64b0-cd78-4c30-b2b0-7ce7b3f59ce0.png" width="40%">
 
 ***
