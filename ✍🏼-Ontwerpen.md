@@ -17,6 +17,6 @@ Uiteindelijk is het geen van deze drie geworden en ben ik maar gewoon iets gaan 
 
 ***
 <img src="https://user-images.githubusercontent.com/112860052/220917153-1dfaccee-73fe-45a7-93ca-8158fe187f23.png" width="30%" align="right">
-Toen ik het aan andere ging laten zien was ik het er toch niet helemaal eens mee over hoe het er nou uit zag. Toen ben ik samen met iemand gaan zitten om te kijken hoe ik het anders zou kunnen maken en ik heb daar toen weer nieuwe schetsen voor gemaakt. Hier zijn de 3 nieuwe schetsen waarvan er ook 1 een breakdown schets is. Hier ben ik toen mee verder gegaan en dat is uiteindelijk dit geworden en hier ben ik wel tevreden mee.
+Toen ik het aan andere ging laten zien was ik het er toch niet helemaal eens mee over hoe het er nou uit zag. Toen ben ik samen met boudewijn gaan zitten om te kijken hoe ik het anders zou kunnen maken en ik heb daar toen weer nieuwe schetsen voor gemaakt. Hier zijn de 3 nieuwe schetsen waarvan er ook 1 een breakdown schets is. Hier ben ik toen mee verder gegaan en dat is uiteindelijk dit geworden en hier ben ik wel tevreden mee.
 
 <img src="https://user-images.githubusercontent.com/112860052/220632010-7caea1c9-2a2b-4467-8610-ae7c5b907856.png" width="60%">
