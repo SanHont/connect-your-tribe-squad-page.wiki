@@ -20,3 +20,25 @@ app.get('/', function (request, response) {
   })
 });
 ```
+Hier maak ik een loop aan voor 
+
+```ejs
+ <section class="students-wrapper">
+      <% squad.members.forEach(member=> { %>
+        <a href="<%= member.website %>">
+          <article>
+            <% if (member.avatar) { %>
+              <img src="<%= member.avatar %>" alt="De avatar van <%= member.name %>" />
+              <% }else{ %>
+                <img src="/placeholder.jpg" alt="Placeholder avatar" />
+                <% } %>
+                  <h3>
+                    <%= member.name %>
+                      <%= member.prefix %>
+                        <%= member.surname %>
+                  </h3>
+          </article>
+        </a>
+        <% }) %>
+    </section>
+```
