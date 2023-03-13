@@ -20,7 +20,7 @@ app.get('/', function (request, response) {
   })
 });
 ```
-Hier maak ik een loop aan voor 
+Hier maak ik een loop aan die ervoor zorgt dat er voor elke student een nieuw kaartje wordt aangemaakt.
 
 ```ejs
  <section class="students-wrapper">
@@ -41,4 +41,13 @@ Hier maak ik een loop aan voor
         </a>
         <% }) %>
     </section>
+```
+
+Mijn kaartjes bewegen een beetje omhoog zodra je er over heen gaat met je muis, ook veranderen ze dan van kleur. Dit heb ik gedaan met alleen maar CSS en heb ik op de volgende manier werkende gekregen.
+
+```css
+.students-wrapper article:hover {
+  background: var(--fourmile-school);
+  transform: translateY(-0.75rem);
+}
 ```
